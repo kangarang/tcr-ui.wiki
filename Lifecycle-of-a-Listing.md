@@ -5,11 +5,15 @@ Each `Listing` starts out in the **Application** stage.
 * `application_deposit` **>=** `min_deposit` (canonical parameter)
 * The Applicant is allowed to increase the `application_deposit`
 
+---
+
 If _challenged_, a `Listing` moves into the **Voting** stage.
 
 * The msg.sender of the _challenge_ is called the "Challenger"
 * Tokens obtained from Challenger are called `challenge_stake`
 * `challenge_stake` **===** `min_deposit` (canonical parameter)
+
+---
 
 The **Voting** stage consists of 2 sub-periods: _Commit_ and _Reveal_
 
@@ -18,6 +22,8 @@ The **Voting** stage consists of 2 sub-periods: _Commit_ and _Reveal_
 * Tokens used for _voting_ are called `voting_rights`
 * Tokens are _locked_ during the `commit_period`
 * Once the `commit_period` has ended and the `reveal_period` has begun, a Voter can "reveal" his secret vote to unveil the contents
+
+---
 
 If the majority of votes is FOR the Applicant's `Listing`, the `Listing` enters the **Registry** stage.
 
