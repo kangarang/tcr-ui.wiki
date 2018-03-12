@@ -1,6 +1,3 @@
-IPLD
-----
-
 **This section is research. Not required**
 
 InterPlanetary Linked Data
