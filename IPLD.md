@@ -1,6 +1,6 @@
-**This section is research. Not required**
+**Note: this section is research. Not required**
 
-InterPlanetary Linked Data
+## InterPlanetary Linked Data
 
 "a common hash-chain format for distributed data structures" - [Juan Benet](https://www.youtube.com/watch?v=Bqs_LzBjQyk)
 
@@ -82,7 +82,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 * a deterministic description on a serialized format that ensures the same logical object is always serialized to the exact same sequence of bits. This is critical for merkle-linking, and all cryptographic applications
 * [more details](https://github.com/ipld/specs/tree/master/ipld#canonical-format)
 
-**Data structure examples:**
+### Data structure examples
 
 Unix Filesystem:
 
