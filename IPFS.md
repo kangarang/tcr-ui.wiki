@@ -6,10 +6,7 @@ https://medium.com/@ConsenSys/an-introduction-to-ipfs-9bba4860abd0
 
 "IPFS uses content addressing at the HTTP layer. This is the practice of saying instead of creating an identifier that addresses things by location, we’re going to address it by some representation of the content itself. This means that the content is going to determine the address. The mechanism is to take a file, hash it cryptographically so you end up with a very small and secure representation of the file which ensures that someone can not just come up with another file that has the same hash and use that as the address. The address of a file in IPFS usually starts with a hash that identifies some root object and then a path walking down. Instead of a server, you are talking to a specific object and then you are looking at a path within that object."
 
-**EXAMPLE**:
-
-<details>
-<summary>IPFS Pseudocode example</summary>
+**IPFS Pseudocode example:**
 
 ```js
 const listingString = 'consensysclassic.net'
@@ -50,5 +47,3 @@ ipfsPath.forEach(file => {
   // {"id":"consensysclassic.net"}
 })
 ```
-
-</details>
