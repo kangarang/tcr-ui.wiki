@@ -20,10 +20,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 
 * A link between two objects which is content-addressed with the cryptographic hash of the target object, and embedded in the source object
 * A merkle-link is represented in the IPLD object model by a map containing a single key / mapped to a "link value"
-* **EXAMPLE**:
-
-<details>
-<summary>Merkle Links example</summary>
+* **Merkle Link examples**:
 
 ```js
 // A link, represented in json as a "link object"
@@ -53,8 +50,6 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
   }
 }
 ```
-
-</details>
 
 **merkle-dag**: any graphs whose edges are merkle-links. dag stands for "directed acyclic graph"
 
@@ -87,12 +82,9 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 * a deterministic description on a serialized format that ensures the same logical object is always serialized to the exact same sequence of bits. This is critical for merkle-linking, and all cryptographic applications
 * [more details](https://github.com/ipld/specs/tree/master/ipld#canonical-format)
 
-**EXAMPLE:**
+**Data structure examples:**
 
-<details>
-<summary>Datastructure examples</summary>
-
-**Unix Filesystem**
+Unix Filesystem:
 
 ```
 {
@@ -101,7 +93,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 }
 ```
 
-**Chunked file**, split into multiple sub-files
+Chunked file, split into multiple sub-files:
 
 ```
 {
@@ -124,7 +116,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 }
 ```
 
-**Directory**
+Directory:
 
 ```
 {
@@ -146,7 +138,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 }
 ```
 
-**Git blob**
+Git blob:
 
 ```json
 {
@@ -154,7 +146,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 }
 ```
 
-**Git tree**
+Git tree:
 
 ```json
 {
@@ -173,7 +165,7 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
 }
 ```
 
-**Git commit**
+Git commit:
 
 ```json
 {
@@ -196,5 +188,3 @@ In short, IPLD is JSON documents with named merkle-links that can be traversed
     "Merge pull request #7 from ipfs/iprs\n\n(WIP) records + merkledag specs"
 }
 ```
-
-</details>
