@@ -1,4 +1,4 @@
-# Navigate
+# Wiki Navigation
 
 **State Changes**
 
