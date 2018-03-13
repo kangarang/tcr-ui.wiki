@@ -3,39 +3,39 @@ Particular events effectively signal changes in state. The following events are 
 #### Registry
 
 ```
-_Application(bytes32 listingHash, uint deposit, string data)
+_Application(bytes32 indexed listingHash, uint indexed deposit, string data)
   -> new Listing in Application stage
 
-_Challenge(bytes32 listingHash, uint deposit, uint pollID, string data)
+_Challenge(bytes32 indexed listingHash, uint indexed deposit, uint indexed pollID, string data)
   -> Application stage -> Voting stage
 
-_NewListingWhitelisted(bytes32 listingHash)
+_NewListingWhitelisted(bytes32 indexed listingHash)
   -> Application stage -or- Voting stage -> Registry stage
 
-_ApplicationRemoved(bytes32 listingHash)
-_ListingRemoved(bytes32 listingHash)
+_ApplicationRemoved(bytes32 indexed listingHash)
+_ListingRemoved(bytes32 indexed listingHash)
   -> remove Listing from view
 
-_RewardClaimed(address voter, uint challengeID, uint reward)
-_Deposit(bytes32 listingHash, uint added, uint newTotal)
-_Withdrawal(bytes32 listingHash, uint withdrew, uint newTotal)
+_RewardClaimed(address indexed voter, uint indexed challengeID, uint indexed reward)
+_Deposit(bytes32 indexed listingHash, uint indexed added, uint indexed newTotal)
+_Withdrawal(bytes32 indexed listingHash, uint indexed withdrew, uint indexed newTotal)
   -> adjust Listing's deposit accordingly
 ```
 
 #### PLCR Voting
 
 ```
-PollCreated(uint voteQuorum, uint commitDuration, uint revealDuration, uint pollID)
+PollCreated(uint voteQuorum, uint commitDuration, uint revealDuration, uint indexed pollID)
   -> new parameterization proposal
 
-VoteCommitted(address voter, uint pollID, uint numTokens)
+VoteCommitted(address indexed voter, uint indexed pollID, uint indexed numTokens)
   -> increase committed numTokens for pollID
 
-VoteRevealed(address voter, uint pollID, uint numTokens, uint choice)
+VoteRevealed(address indexed voter, uint indexed pollID, uint indexed numTokens, uint choice)
   -> decrease committed numTokens for pollID
   -> increase revealed numTokens for pollID
 
-VotingRightsGranted(address voter, uint numTokens)
-VotingRightsWithdrawn(address voter, uint numTokens)
+VotingRightsGranted(address indexed voter, uint indexed numTokens)
+VotingRightsWithdrawn(address indexed voter, uint indexed numTokens)
   -> user-specific
 ```
