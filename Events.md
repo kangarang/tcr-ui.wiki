@@ -25,7 +25,7 @@ _Withdrawal(bytes32 indexed listingHash, uint indexed withdrew, uint indexed new
 #### PLCR Voting
 
 ```
-PollCreated(uint voteQuorum, uint commitDuration, uint revealDuration, uint indexed pollID)
+PollCreated(uint indexed voteQuorum, uint indexed commitDuration, uint revealDuration, uint indexed pollID)
   -> new parameterization proposal
 
 VoteCommitted(address indexed voter, uint indexed pollID, uint indexed numTokens)
