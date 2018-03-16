@@ -10,7 +10,7 @@
 - [Transactions](https://github.com/kangarang/tcr-ui/wiki/Transactions)
 - [Calls](https://github.com/kangarang/tcr-ui/wiki/Calls)
 
-**InterPlanetary Storage**
+**InterPlanetary Shenanigans**
 
 - [IPFS](https://github.com/kangarang/tcr-ui/wiki/IPFS)
 - [IPLD](https://github.com/kangarang/tcr-ui/wiki/IPLD)
