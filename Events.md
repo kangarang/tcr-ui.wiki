@@ -9,9 +9,11 @@ _Application(bytes32 indexed listingHash, uint indexed deposit, string data)
 _Challenge(bytes32 indexed listingHash, uint indexed deposit, uint indexed pollID, string data)
   -> Application stage -> Voting stage
 
+_ChallengeFailed(uint indexed challengeID)
 _NewListingWhitelisted(bytes32 indexed listingHash)
   -> Application stage -or- Voting stage -> Registry stage
 
+_ChallengeSucceeded(uint indexed challengeID)
 _ApplicationRemoved(bytes32 indexed listingHash)
 _ListingRemoved(bytes32 indexed listingHash)
   -> remove Listing from view
